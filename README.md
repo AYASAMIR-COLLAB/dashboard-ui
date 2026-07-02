@@ -16,5 +16,8 @@ A modern dashboard interface built using HTML and CSS.
 * Font Awesome
 
 ## Author
+Aya Mohamed 
 
-Aya Mohamed Samir
+## Preview
+
+![Dashboard Preview](assets/Screen Recording 2026-07-02 034609.mp4)
